@@ -1,0 +1,85 @@
+{
+  "active_user_id": "user_1",
+  "users": {
+    "user_1": {
+      "profile": {
+        "name": "Poyraz",
+        "age": 20,
+        "height_cm": 170,
+        "weight_kg": 70,
+        "goal": "maintain",
+        "calorie_target": 2200,
+        "water_target_l": 2.5,
+        "workout_target_min": 30
+      },
+      "logs": {
+        "2026-04-23": {
+          "meals": [
+            {
+              "meal_name": "Tuna Sandwich",
+              "calories": 360,
+              "timestamp": "2026-04-23T15:14:21.758300",
+              "source": "recipe"
+            }
+          ],
+          "water": [],
+          "workouts": []
+        }
+      }
+    },
+    "user_2": {
+      "profile": {
+        "name": "killian",
+        "age": 35,
+        "height_cm": 170.0,
+        "weight_kg": 87.0,
+        "goal": "maintain",
+        "calorie_target": 2200,
+        "water_target_l": 2.5,
+        "workout_target_min": 30
+      },
+      "logs": {
+        "2026-04-24": {
+          "meals": [
+            {
+              "meal_name": "Tuna Sandwich",
+              "calories": 360,
+              "timestamp": "2026-04-24T20:37:49.027901",
+              "source": "recipe"
+            }
+          ],
+          "water": [
+            {
+              "amount_ml": 250,
+              "timestamp": "2026-04-24T20:38:17.519661"
+            }
+          ],
+          "workouts": []
+        },
+        "2026-04-27": {
+          "meals": [
+            {
+              "meal_name": "Omelette",
+              "calories": 260,
+              "timestamp": "2026-04-27T11:57:39.658579",
+              "source": "recipe"
+            }
+          ],
+          "water": [
+            {
+              "amount_ml": 250,
+              "timestamp": "2026-04-27T11:56:57.028800"
+            }
+          ],
+          "workouts": [
+            {
+              "workout_type": "nf\u0131enf\u0131f",
+              "duration_min": 45,
+              "timestamp": "2026-04-27T11:57:06.991667"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
